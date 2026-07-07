@@ -1,0 +1,6 @@
+{
+  "name": "Wasely",
+  "description": "منصة توصيل احترافية لمدينة السادات تربط بين العملاء، المتاجر، والمناديب تحت إدارة رئيسية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
